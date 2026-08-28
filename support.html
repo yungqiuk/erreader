@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ERReader — support</title>
+<style>
+  :root { --bg:#0E1625; --card:#16202E; --ink:#EFF1F5; --muted:#97A2B4; --accent:#F9AD37; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width:720px; margin:0 auto; padding:48px 22px 80px; }
+  h1 { font-size:30px; margin:0 0 8px; }
+  h2 { font-size:20px; margin:36px 0 10px; }
+  h3 { font-size:17px; margin:26px 0 6px; }
+  p, li { margin:0 0 14px; }
+  ul { padding-left:22px; }
+  .mail { background:var(--card); border-radius:12px; padding:16px 18px; margin:22px 0 8px;
+          font-size:19px; }
+  a { color:var(--accent); }
+  .ru { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Support</h1>
+  <p>Write to us — we answer within two business days.</p>
+  <div class="mail"><a href="mailto:yungqifr@gmail.com">yungqifr@gmail.com</a></div>
+
+  <h2>Frequently asked</h2>
+
+  <h3>How do I add a book?</h3>
+  <p>Tap “+” on the shelf and pick a file in Files. EPUB, FB2 and TXT are supported.
+     It also works the other way round: open a book in another app and choose
+     Share → ERReader.</p>
+
+  <h3>The Russian words are unreadable to me</h3>
+  <p>Settings → Translation → Script. <b>Latin</b> spells them in letters you already know
+     (<span class="ru">krovat'</span>), <b>Both</b> shows the two spellings together, and
+     <b>Cyrillic</b> (<span class="ru">кровать</span>) is where you move once the alphabet
+     sticks. You can switch without leaving the page: the “AA” button at the top of the
+     reading screen opens the same settings.</p>
+
+  <h3>Why are some words never replaced, even at 100 %?</h3>
+  <p>Four reasons. Proper nouns are never touched. Homographs are skipped —
+     “ring” is both a thing and an action, and without context the app would pick the wrong
+     one. A word is skipped when its role in the sentence does not match the dictionary
+     entry: “the dark room” is an adjective, while the dictionary knows <span class="ru">тьма</span>,
+     a noun. And some words are simply not in the dictionary — it is large, not infinite.
+     The caption under the ring shows the share you actually got.</p>
+
+  <h3>Why is the Russian verb in the wrong form?</h3>
+  <p>Because the sentence around it is English, and there is nothing for the verb to agree
+     with. Nouns come out right — the article and the word order do the work — but a verb
+     enters in its dictionary form, and plurals of nouns follow the English word.
+     This is a known limitation, not a broken install.</p>
+
+  <h3>I have learned a word. How do I stop it being replaced?</h3>
+  <p>Tap the word and choose “Learned”. It stops being substituted, and the percentage it
+     freed goes to the next word in line.</p>
+
+  <h3>What does the purchase give me?</h3>
+  <p>It removes the ten-pages-a-day limit. It is a one-time purchase, not a subscription:
+     pay once, works forever.</p>
+
+  <h3>I bought it on one device. How do I move it to another?</h3>
+  <p>Settings → About → “Restore purchase”. The purchase is tied to your Apple ID.</p>
+
+  <h3>The book opened as gibberish</h3>
+  <p>Most likely a TXT file in an old encoding. Re-save it as UTF-8 — any text editor
+     can do that. EPUB and FB2 do not have this problem.</p>
+
+  <h3>Nothing is being replaced at all</h3>
+  <p>Check that the share is not at zero: the ring button at the top right of the
+     reading screen.</p>
+
+  <p><a href="index.html">← ERReader</a></p>
+
+</div>
+</body>
+</html>

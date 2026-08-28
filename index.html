@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ERReader — an English book with Russian words</title>
+<meta name="description" content="iOS reader: an English book in which part of the words are Russian. A ring sets how many. Works offline.">
+<style>
+  :root {
+    --bg: #0E1625;
+    --card: #16202E;
+    --ink: #EFF1F5;
+    --muted: #97A2B4;
+    --accent: #F9AD37;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
+  h2 { font-size: 22px; margin: 40px 0 12px; }
+  p { margin: 0 0 16px; }
+  .lead { font-size: 19px; color: var(--muted); }
+  .sample {
+    background: var(--card); border-radius: 14px; padding: 22px 24px;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; line-height: 1.7;
+    margin: 28px 0;
+  }
+  .ru { color: var(--accent); }
+  .sample .note { display:block; font-family:-apple-system, sans-serif; font-size:14px;
+                  color:var(--muted); margin-top:14px; }
+  nav a { color: var(--accent); text-decoration: none; margin-right: 18px; }
+  nav a:hover { text-decoration: underline; }
+  footer { color: var(--muted); font-size: 14px; margin-top: 56px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>ERReader</h1>
+  <p class="lead">An English book in which part of the words are Russian.
+     How many is up to you — a ring, from zero to a hundred per cent.</p>
+
+  <div class="sample">
+    This <span class="ru">утро</span> I got up from the <span class="ru">кровать</span>
+    to go to the <span class="ru">сад</span> for apples.
+    <span class="note">The same line at 12 %. Not sure about a word? Tap it.</span>
+  </div>
+
+  <h2>How it reads</h2>
+  <p>Nobody translates the sentence for you. The English frame holds the grammar —
+     the article, the word order, the preposition — and your head fills in the noun
+     from what is around it. When it does not, one tap shows the word, its part of
+     speech and how it is spelled.</p>
+  <p>Start at five per cent, where a Russian word turns up once a paragraph. Move the
+     ring when that stops slowing you down. Above sixty per cent the app starts
+     replacing function words too, and what is left is a crib rather than a book —
+     the ring says so when you get there.</p>
+
+  <h2>Cyrillic when you are ready for it</h2>
+  <p>An unfamiliar alphabet turns every replaced word into a hole in the page,
+     so the alphabet is a setting, not a wall. <b>Latin</b> spells the word the way
+     you already saw it in <i>Gorbachev</i> and <i>borshch</i>: <span class="ru">krovat'</span>.
+     <b>Both</b> shows the two together. <b>Cyrillic</b> is where you end up:
+     <span class="ru">кровать</span>. Switching is instant and does not reshuffle the page.</p>
+
+  <h2>Your own books</h2>
+  <ul>
+    <li>EPUB, FB2 and plain text. Add them from Files or share them in from another app.</li>
+    <li>The dictionary is inside the app: no network, no account, on a plane or in the metro.</li>
+    <li>Nothing is collected. No ads, no analytics, no trackers.</li>
+    <li>Words you have learned stop being replaced, and the freed percentage goes to the next word.</li>
+  </ul>
+
+  <h2>Price</h2>
+  <p>Three days without limits. After that ten pages a day stay free, and a single
+     purchase removes the limit for good. It is not a subscription: nothing renews,
+     nothing is charged again.</p>
+
+  <nav>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="support.html">Support</a>
+  </nav>
+
+  <footer>
+    Dictionary built from Wiktionary data, CC BY-SA 4.0.
+    Frequency lists from the FrequencyWords project, MIT.
+  </footer>
+
+</div>
+</body>
+</html>
